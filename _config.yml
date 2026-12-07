@@ -1,9 +1,9 @@
 # ---- Site settings: edit these first ----
-title: "Jeremy Paul Ruiz"
+title: "Jeremy Paul Ruiz (Paul)"
 tagline: "Senior Cyber Defence Analyst · Sentinel, KQL & Threat Investigation · CTF Player"
 description: "Threat investigation notes, KQL hunts, and CTF writeups from a Senior Cyber Defence Analyst."
 author:
-  name: "Jeremy Paul Ruiz"
+  name: "Jeremy Paul Ruiz (Paul)"
   linkedin: "https://www.linkedin.com/in/jeremy-paul-ruiz-935b89242"
   github: "https://github.com/jeremypaulruiz"
   email: ""                              # optional, leave blank to hide

@@ -4,7 +4,7 @@ permalink: /about/
 ---
 # About me
 
-I'm **Jeremy Paul Ruiz**, a Senior Cyber Defence Analyst based in Central Luzon, Philippines.
+I'm **Jeremy Paul Ruiz**, but most people call me **Paul**. I'm a Senior Cyber Defence Analyst based in Central Luzon, Philippines.
 
 I'm a cybersecurity professional with hands-on experience in security operations, incident investigation and threat analysis across multiple client environments. I'm driven by curiosity to understand how attackers think, how defences fail, and what the evidence tells us.
 
@@ -14,7 +14,9 @@ I'm a cybersecurity professional with hands-on experience in security operations
 - **Practice:** CTFs and labs
 
 ## Certifications
+
 <!-- PLACEHOLDER: send your certs and I'll fill this table in -->
+
 | Status | Name |
 |---|---|
 | ✅ Earned | [certification] |
