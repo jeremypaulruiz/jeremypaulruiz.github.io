@@ -1,0 +1,50 @@
+# Pages CMS settings: gives this site a simple visual editor at https://app.pagescms.org
+media:
+  input: assets/img
+  output: /assets/img
+
+content:
+  - name: posts
+    label: Blog posts
+    type: collection
+    path: _posts
+    filename: '{year}-{month}-{day}-{primary}.md'
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        required: true
+      - name: tags
+        label: Tags
+        type: string
+        list: true
+      - name: description
+        label: Short summary (shown in link previews)
+        type: string
+      - name: body
+        label: Post
+        type: rich-text
+
+  - name: about
+    label: About page
+    type: file
+    path: about.md
+
+  - name: projects
+    label: Projects page
+    type: file
+    path: projects.md
+
+  - name: home
+    label: Home page
+    type: file
+    path: index.md
+
+  - name: settings
+    label: Site settings (name, tagline, links)
+    type: file
+    path: _config.yml
