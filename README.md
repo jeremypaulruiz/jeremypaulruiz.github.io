@@ -1,10 +1,5 @@
-# My cybersecurity site
+# Jeremy Paul Ruiz (Paul)
 
-A simple Jekyll site that GitHub Pages builds for free. No coding needed to add posts.
+Documenting my path in cybersecurity: hands-on labs, CTF writeups, and what I learn hunting threats in Microsoft Sentinel. Mostly security, but I'll post whatever I find interesting too
 
-- `_config.yml`: your name, tagline, links (edit first)
-- `index.md`, `about.md`, `projects.md`: the pages
-- `_posts/`: blog posts, one Markdown file each, named `YYYY-MM-DD-title.md`
-- `_templates/post-template.md`: copy this to start a new post
-- `assets/img/`: screenshots for posts
-- `docs/`: setup guide and the OneNote-to-post workflow
+🔗 Live site: https://jeremypaulruiz.com
