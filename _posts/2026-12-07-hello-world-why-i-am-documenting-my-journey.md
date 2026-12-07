@@ -1,10 +1,11 @@
 ---
-title: "Hello world: why I'm writing this down"
+title: Test 101
 date: 2026-12-07
-tags: [journey, learning-in-public]
-description: "Why a working defence analyst started a blog, and what I'll be writing about."
+tags:
+  - journey
+  - learning-in-public
+description: Why a working defence analyst started a blog, and what I'll be writing about.
 ---
-
 <!-- PLACEHOLDER: a suggested first post. Rewrite anything that doesn't sound like you. -->
 
 For years my notes have lived in OneNote: KQL queries I keep reaching for, investigation steps, CTF solutions, things I learned the hard way. They've been useful to me, but nobody else can see them, and I don't revisit them as often as I should.
