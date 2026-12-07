@@ -1,0 +1,29 @@
+# ---- Site settings: edit these first ----
+title: "YOUR NAME"                       # PLACEHOLDER
+tagline: "Cybersecurity learner · Blue team · Home labs"   # PLACEHOLDER
+description: "Notes, writeups and projects from my cybersecurity journey."
+author:
+  name: "YOUR NAME"                      # PLACEHOLDER
+  linkedin: "https://www.linkedin.com/in/your-handle"   # PLACEHOLDER
+  github: "https://github.com/your-username"            # PLACEHOLDER
+  email: ""                              # optional, leave blank to hide
+url: ""          # later: "https://yourname.dev"
+baseurl: ""
+
+# ---- Build settings (no need to touch) ----
+markdown: kramdown
+permalink: /blog/:year/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+exclude:
+  - _templates
+  - docs
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { layout: default }
