@@ -4,23 +4,30 @@ permalink: /about/
 ---
 # About me
 
-<!-- PLACEHOLDER: replace everything below with your own story -->
-Hi, I'm **YOUR NAME**. I'm currently working toward a career in cybersecurity, with a focus on **[blue team / SOC / pentesting / GRC — pick yours]**.
+I'm **Jeremy Paul Ruiz**, a Senior Cyber Defence Analyst based in Central Luzon, Philippines.
 
-## Where I'm at
-- **Currently:** studying for [certification], building a home lab
-- **Background:** [your current or previous role]
-- **Interests:** network security, threat detection, CTFs
+I'm a cybersecurity professional with hands-on experience in security operations, incident investigation and threat analysis across multiple client environments. I'm driven by curiosity to understand how attackers think, how defences fail, and what the evidence tells us.
 
-## Certifications & training
+## What I work with
+- **SIEM & hunting:** Microsoft Sentinel, KQL
+- **Investigation:** alert triage, incident investigation, threat analysis
+- **Practice:** CTFs and labs
+
+## Certifications
+<!-- PLACEHOLDER: send your certs and I'll fill this table in -->
 | Status | Name |
 |---|---|
-| ✅ Done | [e.g. Google Cybersecurity Certificate] |
-| 📚 In progress | [e.g. CompTIA Security+] |
-| 🎯 Next | [e.g. BTL1 / eJPT / CySA+] |
+| ✅ Earned | [certification] |
+| 📚 Studying | [certification] |
 
-## Platforms
-- TryHackMe / Hack The Box: [profile links]
+## Find me
+- [LinkedIn]({{ site.author.linkedin }})
+- [GitHub]({{ site.author.github }})
 
-## Contact
-Best way to reach me is [LinkedIn]({{ site.author.linkedin }}).
+## Where I practise
+- [TryHackMe](https://tryhackme.com/p/4n0m41y): rooms and learning paths
+- [LetsDefend](https://app.letsdefend.io/user/LogicByt3): SOC alert triage and investigation
+- [KC7](https://kc7cyber.com/profile/1a5f13c3): KQL-based threat hunting games
+
+## A note on what I share
+Everything here is from labs, CTFs or public research. I don't share client data, internal details, or anything from real investigations that could identify an organisation.

@@ -1,36 +1,39 @@
 ---
-title: "Hello world: why I'm documenting my cybersecurity journey"
+title: "Hello world: why I'm writing this down"
 date: 2026-12-07
 tags: [journey, learning-in-public]
-description: "Why I started this blog and what I'll be writing about."
+description: "Why a working defence analyst started a blog, and what I'll be writing about."
 ---
 
-<!-- PLACEHOLDER: this is a sample first post. Rewrite it in your own voice. -->
+<!-- PLACEHOLDER: a suggested first post. Rewrite anything that doesn't sound like you. -->
 
-For a while now my notes have lived in OneNote: lab setups, commands I keep forgetting, CTF solutions, cert study notes. They've helped me, but nobody else can see them, and honestly I don't revisit them as much as I should.
+For years my notes have lived in OneNote: KQL queries I keep reaching for, investigation steps, CTF solutions, things I learned the hard way. They've been useful to me, but nobody else can see them, and I don't revisit them as often as I should.
 
-So I'm starting this site to **learn in public**.
+So I'm starting to write them up in public.
 
 ## What I'll post here
 
-- **Lab notes**: how I set up and broke things in my home lab
-- **CTF writeups**: TryHackMe / Hack The Box rooms, with my reasoning
-- **Cert journey**: what I studied, what worked, what didn't
-- **TIL**: short posts on one thing I learned that week
+- **Hunting & detection:** KQL queries for Sentinel and what they actually catch
+- **Investigation lessons:** how I approach an alert, built from labs and public data (never client data)
+- **CTF writeups:** the reasoning behind the solve, not just the flag
+- **TIL:** short notes on one thing I learned that week
 
 ## Why bother?
 
-1. Writing it down forces me to actually understand it.
-2. It's proof of work: anyone can say they're learning, this shows it.
-3. If one post saves someone else an hour of Googling, that's a win.
+1. Writing it down forces me to understand it properly.
+2. It gives back to a community I've learned a lot from.
+3. If one post saves another analyst an hour, that's a win.
 
-## Example: a command I use all the time
+## Example: a query I reach for often
 
-```bash
-# Quick scan of the top 1000 TCP ports with service detection
-nmap -sV -T4 10.10.10.10
+```kql
+// Failed sign-ins by account and IP in the last 24 hours
+SigninLogs
+| where TimeGenerated > ago(24h)
+| where ResultType != "0"
+| summarize Failures = count() by UserPrincipalName, IPAddress
+| where Failures > 10
+| order by Failures desc
 ```
 
-> Only scan machines you own or are explicitly allowed to test (labs, CTF targets).
-
-See you in the next post.
+Just make it exist first. You can make it good later.

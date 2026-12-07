@@ -4,25 +4,25 @@ permalink: /projects/
 ---
 # Projects
 
-<!-- PLACEHOLDER: these are examples. Keep the format, swap in your real work. -->
+<!-- PLACEHOLDER: these cards are suggestions. Replace the links as you publish things, and delete any you don't want. -->
 
 <div class="card">
-<h3>🖥️ Home lab: Active Directory + SIEM</h3>
-<p>Built a small Windows AD domain in VirtualBox and forwarded logs to Splunk/Wazuh to practise detecting brute-force and Kerberoasting.</p>
-<p class="stack">VirtualBox · Windows Server · Wazuh · Sysmon</p>
-<p><a href="#">Writeup</a> · <a href="#">GitHub</a></p>
+<h3>🔎 KQL hunting queries</h3>
+<p>A growing collection of Microsoft Sentinel / Defender hunting queries I've written and tested in labs, each with what it detects and how to tune it.</p>
+<p class="stack">KQL · Microsoft Sentinel · Defender XDR</p>
+<p><a href="/blog/">Coming soon on the blog</a></p>
+</div>
+
+<div class="card">
+<h3>🧩 Investigation write-ups</h3>
+<p>Sanitised walkthroughs of how I approach an investigation: from first alert to timeline to conclusion, using lab or public datasets.</p>
+<p class="stack">Incident response · Threat analysis · MITRE ATT&amp;CK</p>
+<p><a href="/blog/">Coming soon on the blog</a></p>
 </div>
 
 <div class="card">
 <h3>🚩 CTF writeups</h3>
-<p>Walkthroughs of rooms and boxes I've completed, focused on the reasoning, not just the flags.</p>
-<p class="stack">TryHackMe · Hack The Box · picoCTF</p>
+<p>Walkthroughs of challenges I've solved, focused on the reasoning rather than just the flag.</p>
+<p class="stack">CTFs · Forensics · Blue team challenges</p>
 <p><a href="/blog/">Read on the blog</a></p>
-</div>
-
-<div class="card">
-<h3>🐍 Small security scripts</h3>
-<p>Python helpers I wrote while learning, e.g. a log parser that flags failed SSH logins.</p>
-<p class="stack">Python · Bash</p>
-<p><a href="#">GitHub</a></p>
 </div>

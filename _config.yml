@@ -1,13 +1,13 @@
 # ---- Site settings: edit these first ----
-title: "YOUR NAME"                       # PLACEHOLDER
-tagline: "Cybersecurity learner · Blue team · Home labs"   # PLACEHOLDER
-description: "Notes, writeups and projects from my cybersecurity journey."
+title: "Jeremy Paul Ruiz"
+tagline: "Senior Cyber Defence Analyst · Sentinel, KQL & Threat Investigation · CTF Player"
+description: "Threat investigation notes, KQL hunts, and CTF writeups from a Senior Cyber Defence Analyst."
 author:
-  name: "YOUR NAME"                      # PLACEHOLDER
-  linkedin: "https://www.linkedin.com/in/your-handle"   # PLACEHOLDER
-  github: "https://github.com/your-username"            # PLACEHOLDER
+  name: "Jeremy Paul Ruiz"
+  linkedin: "https://www.linkedin.com/in/jeremy-paul-ruiz-935b89242"
+  github: "https://github.com/jeremypaulruiz"
   email: ""                              # optional, leave blank to hide
-url: ""          # later: "https://yourname.dev"
+url: "https://jeremypaulruiz.github.io"   # change if you buy a domain
 baseurl: ""
 
 # ---- Build settings (no need to touch) ----
