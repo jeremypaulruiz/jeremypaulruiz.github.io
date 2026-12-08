@@ -12,7 +12,12 @@ baseurl: ""
 
 # ---- Build settings (no need to touch) ----
 markdown: kramdown
+future: true      # show posts dated "today" in Manila time even before UTC catches up
 permalink: /blog/:year/:title/
+collections:
+  random:
+    output: true
+    permalink: /random/:title/
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
@@ -24,6 +29,8 @@ exclude:
   - Gemfile.lock
 defaults:
   - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "", type: random }
     values: { layout: post }
   - scope: { path: "" }
     values: { layout: default }
